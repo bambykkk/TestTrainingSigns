@@ -1,0 +1,8 @@
+path: my_dataset
+train: train/images
+val: val/images
+
+names:
+  0: give_way
+  1: main_road
+  2: pedestrian_crossing
